@@ -24,7 +24,7 @@ Each daily folder should contain the task implementation and, where useful, a sh
 
 | Day | Topic | Status |
 | --- | --- | --- |
-| Day 01 | Add your first internship task here | Pending |
+| Day 01 | Set up Python, Git and a virtual environment | Documentation added; local verification pending |
 
 ## Tech stack
 Python • Machine Learning • Deep Learning • PyTorch • Generative AI • LLMs
