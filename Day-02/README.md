@@ -1,60 +1,51 @@
 # Day 02 - Clean a CSV with Pandas and NumPy
 
 ## Objective
-Clean a small student database stored in a CSV file using Pandas and NumPy.
+Clean a simple student database stored in a CSV file by identifying and filling missing values.
 
 ## Files
-- `student_data.csv` - practice student records with a few common data-quality issues.
-- `clean_student_data.py` - Python script that cleans the CSV and saves a new file.
-- `requirements.txt` - libraries required for this task.
-- `cleaned_student_data.csv` - generated output after running the script (not committed; generate it locally).
+- `students.csv` - small **synthetic sample dataset** with missing values, provided so the script can be run. It is not represented as the original internship dataset.
+- `clean_students.py` - the code used for this task, preserving the simple approach.
+- `requirements.txt` - the required Python libraries.
 
-The included CSV is a small practice dataset for this task. Use the original internship dataset instead when it is available, keeping a backup before cleaning.
-
-## What the dataset demonstrates
-The practice CSV includes missing values, extra spaces, inconsistent city-name capitalization, a non-numeric marks value, a repeated student ID, and a blank student name.
-
-## Cleaning steps
-1. Read the CSV file using `pandas.read_csv()`.
-2. Remove extra spaces from column names and text values.
-3. Convert Age, Marks, and Student_ID to numeric values.
-4. Treat invalid numeric values and blank cells as missing values.
-5. Remove rows without a student ID or name.
-6. Remove repeated student IDs, keeping the first record.
-7. Fill missing ages with the median and missing marks with the mean.
-8. Standardize text capitalization.
-9. Use NumPy's `np.where()` to add a Pass / Needs Improvement result.
-10. Save the cleaned data to `cleaned_student_data.csv`.
+## Steps performed
+1. Read the CSV file using `pd.read_csv()`.
+2. Count the records before cleaning using `len(df)`.
+3. Find missing values in every column using `df.isnull().sum()`.
+4. Fill missing values:
+   - `Age` with the mean of the Age column.
+   - `Mark` with the mean of the Mark column.
+   - `Department` with the most common value using mode.
+   - `Attendance` with the mean of the Attendance column.
+5. Check missing values again after cleaning.
+6. Count the records after cleaning and compare the counts.
 
 ## Libraries used
-- **Pandas:** reading, cleaning, filtering, handling missing values, removing duplicates, and saving CSV data.
-- **NumPy:** creating the result column and calculating the average marks.
+- **Pandas:** reading the CSV, detecting missing values, filling missing values, and counting records.
+- **NumPy:** imported in the task code. This particular version does not call a NumPy function; the cleaning operations are performed using Pandas.
 
 ## How to run
-
-Activate your Python virtual environment first. Then install the dependencies:
+Open a terminal inside the `Day-02` folder and run:
 
 ```bash
 python -m pip install -r requirements.txt
+python clean_students.py
 ```
 
-Run the script from this folder:
+## Important observations
+- Mean is used for numeric columns: Age, Mark, and Attendance.
+- Mode is used for the categorical Department column.
+- The code fills missing values; it does not delete rows.
+- Therefore, the count before and after cleaning should remain the same.
+- The original code prints the missing-value counts after cleaning, but does not save a new CSV file.
 
-```bash
-python clean_student_data.py
+To save the cleaned data as a separate file, you can add this line after filling the missing values:
+
+```python
+df.to_csv("cleaned_students.csv", index=False)
 ```
 
-The script prints a small summary and creates `cleaned_student_data.csv` in the same folder.
+## Learning outcome
+Practised loading a CSV file, checking missing values, filling numeric and categorical missing values, and comparing record counts before and after cleaning.
 
-## Expected result
-The terminal displays the number of original and cleaned records, the number removed, and the average marks. The cleaned CSV contains consistent text values, numeric Age and Marks columns, and a Result column.
-
-## Concepts learned
-- Reading and writing CSV files
-- Data cleaning with Pandas
-- Handling missing and invalid values
-- Removing duplicate records
-- Basic NumPy operations
-- Saving a cleaned dataset
-
-**Status:** Practice files and instructions added. Run the script locally to verify the output.
+**Status:** Code and illustrative sample CSV uploaded. Run the script locally to verify the output.
