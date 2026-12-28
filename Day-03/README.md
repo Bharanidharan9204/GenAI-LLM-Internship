@@ -73,3 +73,19 @@ The test set contains 30 records (25% of 120). Results can vary if the dataset o
 
 ## Note
 This is a learning exercise using a student placement dataset. The model accuracy is an evaluation result on this particular test split, not a guarantee of real-world placement prediction performance.
+
+## Google Colab execution screenshots
+
+The following screenshots are from the completed Google Colab run. The student names in the dataset preview have been anonymized for this public repository.
+
+### Dataset preview
+![Anonymized student records preview](results/student_records_preview_anonymized.png)
+
+### Model accuracy and comparison
+![Baseline and Decision Tree accuracy results](results/model_accuracy.png)
+
+Recorded results:
+- Majority Classifier Accuracy: 50.0%
+- Decision Tree Accuracy: 80.0%
+
+The Decision Tree performed better than the majority-class baseline on this train/test split.
