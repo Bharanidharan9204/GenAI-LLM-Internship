@@ -1,0 +1,121 @@
+Student_ID,Name,Age,Department,Attendance_Percent,Study_Hours_Per_Day,Internal_Marks,Previous_CGPA,Backlogs,Placement_Status
+STU001,Student_001,18,CSE,89.1,4.3,70.8,9.03,0,Placed
+STU002,Student_002,23,IT,78.5,4.6,83.1,8.3,1,Placed
+STU003,Student_003,19,AIML,83.2,3.4,85.5,8.47,0,Placed
+STU004,Student_004,23,IT,54.6,2.9,88.4,6.12,2,Not Placed
+STU005,Student_005,20,CSE,75.6,2.0,77.7,8.76,0,Placed
+STU006,Student_006,22,IT,86.8,4.5,83.7,8.39,0,Placed
+STU007,Student_007,24,IT,42.5,2.9,54.0,,1,Not Placed
+STU008,Student_008,23,CSE,91.9,5.7,83.1,8.89,0,Placed
+STU009,Student_009,20,IT,82.5,3.7,80.1,6.71,0,Not Placed
+STU010,Student_010,21,IT,57.3,0.5,47.7,7.32,2,Not Placed
+STU011,Student_011,21,IT,100.0,5.6,97.7,7.21,0,Placed
+STU012,Student_012,22,IT,72.2,4.6,80.4,7.24,0,Placed
+STU013,Student_013,19,CSE,76.6,2.8,64.5,5.4,0,Not Placed
+STU014,Student_014,22,AIML,59.8,,43.5,6.05,1,Not Placed
+STU015,Student_015,18,CSE,91.7,5.3,100.0,8.75,0,Placed
+STU016,Student_016,19,IT,76.7,5.5,86.2,7.3,1,Placed
+STU017,Student_017,20,CSE,90.1,3.6,92.3,7.31,1,Placed
+STU018,Student_018,18,AIML,64.9,2.9,87.0,7.64,2,Not Placed
+STU019,Student_019,20,CSE,61.3,3.7,76.4,7.26,2,Not Placed
+STU020,Student_020,18,IT,,3.1,57.2,7.63,2,Not Placed
+STU021,Student_021,23,IT,65.6,3.7,65.5,6.7,0,Not Placed
+STU022,Student_022,20,CSE,88.3,4.6,79.5,8.13,0,Placed
+STU023,Student_023,22,CSE,87.1,4.7,80.8,8.74,0,Placed
+STU024,Student_024,19,IT,90.7,4.6,72.8,8.3,0,Placed
+STU025,Student_025,21,IT,70.7,2.9,53.4,5.88,2,Not Placed
+STU026,Student_026,22,IT,51.6,2.1,54.7,5.96,1,Not Placed
+STU027,Student_027,22,AIML,61.3,1.9,47.3,,0,Not Placed
+STU028,Student_028,18,IT,88.4,,89.0,5.28,0,Not Placed
+STU029,Student_029,20,CSE,75.7,5.4,95.0,7.48,3,Not Placed
+STU030,Student_030,21,AIML,56.6,3.6,61.0,5.17,2,Not Placed
+STU031,Student_031,20,IT,,2.7,58.5,6.51,1,Not Placed
+STU032,Student_032,18,CSE,80.0,5.4,72.6,5.05,0,Not Placed
+STU033,Student_033,22,CSE,68.5,5.4,78.9,7.45,0,Placed
+STU034,Student_034,22,AIML,71.9,2.8,71.0,8.02,1,Not Placed
+STU035,Student_035,22,AIML,68.3,2.2,58.8,7.46,2,Not Placed
+STU036,Student_036,23,IT,87.7,2.8,65.3,5.09,2,Not Placed
+STU037,Student_037,21,IT,86.6,4.6,83.0,7.48,0,Placed
+STU038,Student_038,24,IT,89.5,3.6,87.9,7.9,1,Placed
+STU039,Student_039,22,AIML,92.2,4.8,78.5,7.17,1,Placed
+STU040,Student_040,23,AIML,85.6,6.7,76.8,6.58,0,Placed
+STU041,Student_041,23,IT,66.7,3.6,49.9,6.42,1,Not Placed
+STU042,Student_042,21,AIML,76.8,4.6,87.6,7.52,2,Placed
+STU043,Student_043,24,AIML,87.6,3.8,74.3,7.81,0,Placed
+STU044,Student_044,23,IT,63.3,4.7,55.3,6.96,0,Not Placed
+STU045,Student_045,23,AIML,73.8,3.9,85.3,7.54,0,Placed
+STU046,Student_046,20,IT,81.4,4.9,82.9,8.34,1,Placed
+STU047,Student_047,23,AIML,80.0,2.6,32.1,7.52,4,Not Placed
+STU048,Student_048,21,CSE,90.3,3.7,73.8,8.36,4,Not Placed
+STU049,Student_049,24,CSE,72.9,1.6,88.2,5.92,0,Not Placed
+STU050,Student_050,19,IT,94.3,3.7,71.4,8.4,0,Placed
+STU051,Student_051,19,AIML,59.9,2.3,60.2,8.34,2,Not Placed
+STU052,Student_052,24,IT,83.0,5.6,82.7,8.71,0,Placed
+STU053,Student_053,22,IT,43.0,2.8,63.0,6.79,0,Not Placed
+STU054,Student_054,20,IT,76.7,3.5,79.3,4.33,0,Not Placed
+STU055,Student_055,20,AIML,90.5,5.5,74.9,7.62,1,Placed
+STU056,Student_056,24,IT,71.2,3.1,79.3,8.51,0,Placed
+STU057,Student_057,20,AIML,89.3,6.7,69.5,7.23,1,Placed
+STU058,Student_058,19,AIML,100.0,4.0,92.4,7.62,0,Placed
+STU059,Student_059,20,CSE,89.4,5.4,83.9,8.6,0,Placed
+STU060,Student_060,21,IT,93.8,3.6,83.6,7.14,1,Placed
+STU061,Student_061,23,CSE,78.6,6.4,81.1,7.23,0,Not Placed
+STU062,Student_062,20,IT,84.2,2.7,63.7,4.81,0,Not Placed
+STU063,Student_063,24,CSE,100.0,5.1,86.0,7.84,0,Placed
+STU064,Student_064,24,CSE,79.3,3.2,78.6,8.09,0,Placed
+STU065,Student_065,20,AIML,76.1,4.5,91.4,6.72,1,Placed
+STU066,Student_066,24,AIML,68.1,2.1,87.1,6.9,0,Not Placed
+STU067,Student_067,24,IT,67.9,4.6,64.5,4.18,3,Not Placed
+STU068,Student_068,18,CSE,94.6,4.7,79.6,8.86,1,Placed
+STU069,Student_069,18,AIML,75.3,1.7,48.0,7.09,3,Not Placed
+STU070,Student_070,23,CSE,87.8,5.6,65.3,8.3,0,Placed
+STU071,Student_071,18,CSE,78.3,3.1,83.5,7.32,2,Placed
+STU072,Student_072,20,CSE,75.2,0.5,50.0,5.39,1,Not Placed
+STU073,Student_073,21,CSE,100.0,5.4,65.9,7.09,0,Placed
+STU074,Student_074,24,AIML,85.2,0.5,,7.43,2,Not Placed
+STU075,Student_075,20,AIML,61.9,3.4,62.4,7.11,1,Not Placed
+STU076,Student_076,23,CSE,75.1,4.2,58.9,7.43,2,Not Placed
+STU077,Student_077,20,CSE,86.9,5.2,86.4,6.92,0,Placed
+STU078,Student_078,20,AIML,85.3,6.3,87.7,6.54,0,Placed
+STU079,Student_079,24,AIML,87.4,4.0,78.2,7.94,1,Placed
+STU080,Student_080,22,IT,53.8,1.6,73.9,8.22,4,Not Placed
+STU081,Student_081,24,AIML,92.6,5.8,63.0,6.5,0,Placed
+STU082,Student_082,21,IT,66.7,1.0,53.9,5.75,0,Not Placed
+STU083,Student_083,21,AIML,56.2,2.9,95.0,6.99,2,Not Placed
+STU084,Student_084,24,CSE,100.0,4.7,92.1,8.89,2,Placed
+STU085,Student_085,18,CSE,73.4,2.6,58.4,6.62,3,Not Placed
+STU086,Student_086,21,CSE,82.5,4.4,79.2,7.75,1,Placed
+STU087,Student_087,19,IT,65.5,1.3,51.9,6.73,3,Not Placed
+STU088,Student_088,24,CSE,81.1,,50.3,7.61,1,Not Placed
+STU089,Student_089,23,AIML,65.7,1.3,72.6,7.4,2,Not Placed
+STU090,Student_090,20,AIML,93.3,4.3,85.9,6.68,0,Placed
+STU091,Student_091,18,IT,84.9,7.2,,8.29,0,Placed
+STU092,Student_092,18,AIML,60.6,5.6,56.6,6.62,0,Not Placed
+STU093,Student_093,23,CSE,72.3,5.3,85.8,7.85,1,Placed
+STU094,Student_094,21,CSE,72.5,3.8,78.2,7.53,1,Placed
+STU095,Student_095,19,CSE,87.5,4.0,93.0,8.11,0,Placed
+STU096,Student_096,21,AIML,67.4,4.0,71.7,6.31,1,Not Placed
+STU097,Student_097,21,AIML,76.5,4.3,72.4,6.89,0,Placed
+STU098,Student_098,19,CSE,52.4,1.8,60.9,4.0,2,Not Placed
+STU099,Student_099,22,IT,90.8,3.7,62.3,8.5,0,Placed
+STU100,Student_100,20,AIML,61.9,1.6,65.8,7.62,2,Not Placed
+STU101,Student_101,21,AIML,83.6,4.2,59.4,8.66,0,Placed
+STU102,Student_102,24,CSE,96.8,2.5,72.4,8.0,0,Placed
+STU103,Student_103,23,IT,88.1,4.5,89.1,9.63,0,Placed
+STU104,Student_104,24,AIML,87.3,4.7,76.5,8.31,0,Placed
+STU105,Student_105,21,CSE,92.8,3.4,65.9,4.25,2,Not Placed
+STU106,Student_106,23,AIML,,3.9,76.9,6.33,1,Not Placed
+STU107,Student_107,18,IT,66.1,3.9,72.0,8.42,0,Placed
+STU108,Student_108,20,AIML,67.7,3.8,90.8,8.06,0,Not Placed
+STU109,Student_109,22,IT,65.6,1.9,51.0,6.7,3,Not Placed
+STU110,Student_110,24,AIML,75.6,1.3,46.2,7.36,0,Not Placed
+STU111,Student_111,23,AIML,100.0,4.6,77.5,7.82,1,Placed
+STU112,Student_112,20,IT,70.7,4.1,57.8,4.12,3,Not Placed
+STU113,Student_113,21,CSE,95.1,5.0,93.7,7.17,0,Placed
+STU114,Student_114,19,CSE,78.1,0.5,73.6,6.73,4,Not Placed
+STU115,Student_115,21,IT,58.3,1.8,67.3,6.81,2,Not Placed
+STU116,Student_116,19,AIML,88.2,2.5,61.1,5.97,1,Not Placed
+STU117,Student_117,20,IT,57.7,2.7,50.0,8.35,1,Not Placed
+STU118,Student_118,19,AIML,66.0,3.5,58.8,8.04,1,Not Placed
+STU119,Student_119,23,AIML,97.7,3.9,93.6,8.7,1,Placed
+STU120,Student_120,19,AIML,88.4,4.6,75.6,8.24,1,Placed
