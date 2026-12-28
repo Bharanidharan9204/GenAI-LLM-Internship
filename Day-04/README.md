@@ -61,3 +61,23 @@ The script saves `loss_plot.png` in the current working directory and displays t
 The script prints training loss and validation loss every 10 epochs, then displays the loss graph and prints a completion message. Actual loss values and the graph are generated when the script is run.
 
 **Status:** Code and documentation uploaded. Local/Colab execution has not been verified here.
+
+## Google Colab execution evidence
+
+The screenshots below are from the completed 100-epoch Google Colab training run.
+
+### Epoch training and validation loss log
+
+![Training and validation loss log](results/training_epoch_log.png)
+
+### Training and validation loss graph
+
+![Training and validation loss graph](results/training_validation_loss.png)
+
+## Observations from this run
+- At epoch 10, training loss was 0.5176 and validation loss was 0.5222.
+- Validation loss reached its lowest displayed value of 0.2741 at epoch 30.
+- At epoch 100, training loss was 0.0400 while validation loss was 0.4601.
+- Training loss continued to decrease while validation loss increased after its earlier minimum. This pattern suggests the model may be overfitting.
+
+**Status:** Executed in Google Colab for 100 epochs. Training log and loss-curve evidence uploaded.
