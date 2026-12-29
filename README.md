@@ -28,6 +28,7 @@ Each daily folder should contain the task implementation and, where useful, a sh
 | Day 02 | Clean a student CSV with Pandas and NumPy | Code and anonymized dataset uploaded; local run pending |
 | Day 03 | Train a baseline classifier (DummyClassifier vs Decision Tree) | Completed in Google Colab; baseline 50%, Decision Tree 80% |
 | Day 04 | Build a neural network using PyTorch | Executed in Colab; training log and loss graph uploaded |
+| Day 05 | Clean and split text into sentences | Code and Colab execution evidence uploaded; 4 sentences extracted |
 
 ## Tech stack
 Python • Machine Learning • Deep Learning • PyTorch • Generative AI • LLMs
