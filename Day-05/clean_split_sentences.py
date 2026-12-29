@@ -17,7 +17,7 @@ It is interesting.
 
 
 # Step 3: Clean the text
-cleaned_text = re.sub(r"\\s+", " ", text)
+cleaned_text = re.sub(r"\s+", " ", text)
 cleaned_text = cleaned_text.strip()
 
 
@@ -25,7 +25,7 @@ cleaned_text = cleaned_text.strip()
 print("Original Text:")
 print(text)
 
-print("\\nCleaned Text:")
+print("\nCleaned Text:")
 print(cleaned_text)
 
 
@@ -34,11 +34,11 @@ sentences = sent_tokenize(cleaned_text)
 
 
 # Step 6: Display individual sentences
-print("\\nSplit Sentences:")
+print("\nSplit Sentences:")
 
 for i, sentence in enumerate(sentences, start=1):
     print(f"{i}. {sentence}")
 
 
 # Step 7: Count total sentences
-print("\\nTotal Sentences:", len(sentences))
+print("\nTotal Sentences:", len(sentences))
