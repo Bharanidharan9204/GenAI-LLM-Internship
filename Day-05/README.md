@@ -9,7 +9,9 @@ Clean raw text by removing unnecessary whitespace, split the text into individua
 ## Files
 - `clean_split_sentences.py` - Python script that processes five text examples.
 - `requirements.txt` - required Python package.
-- `results/colab_output.webp` - screenshot from the earlier single-example run. This is previous evidence and does not yet demonstrate the updated five-example requirement.
+- `results/example_1_and_2.png` - Colab output for examples 1 and 2.
+- `results/examples_3_and_4.png` - Colab output for examples 3 and 4.
+- `results/example_5.png` - Colab output for example 5 and the completion message.
 
 ## What the five examples cover
 1. Multiple spaces, exclamation marks, commas, and numbers.
@@ -46,17 +48,30 @@ python clean_split_sentences.py
 
 The first run downloads the `punkt_tab` tokenizer resource. An internet connection is required for this download.
 
-## Expected output
-The program displays five clearly labelled examples. For every example it shows the original text, cleaned text, numbered sentences, and total sentence count. At the end, it prints:
+## Google Colab execution evidence
 
-```text
-All 5 examples processed successfully!
-```
+The three screenshots below replace the earlier single-example screenshot. Together, they show the output for all five examples.
 
-## Previous execution evidence
-The existing screenshot shows the earlier single-example version with four extracted sentences. Run the updated five-example script in Google Colab and upload a fresh screenshot to demonstrate the new completion requirement.
+### Examples 1 and 2
+![Colab output for examples 1 and 2](results/example_1_and_2.png)
 
-![Earlier single-example Google Colab output](results/colab_output.webp)
+### Examples 3 and 4
+![Colab output for examples 3 and 4](results/examples_3_and_4.png)
+
+### Example 5 and completion message
+![Colab output for example 5](results/example_5.png)
+
+## Observed sentence counts
+
+| Example | Sentences extracted |
+| --- | ---: |
+| 1 | 3 |
+| 2 | 3 |
+| 3 | 2 |
+| 4 | 3 |
+| 5 | 2 |
+
+**All 5 examples processed successfully.**
 
 ## Learning outcome
-Practised basic text preprocessing, regular expressions, whitespace normalization, sentence tokenization, punctuation handling, and sentence counting across multiple examples.
+Practised basic text preprocessing, regular expressions, whitespace normalization, sentence tokenization, punctuation and number handling, and sentence counting across multiple examples.
