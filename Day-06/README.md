@@ -1,4 +1,4 @@
-# Day 6 – Character Tokenizer
+# Day-06 – Character Tokenizer
 
 ## Objective
 Build a character-level tokenizer that converts text into numerical character IDs and converts those IDs back into text.
