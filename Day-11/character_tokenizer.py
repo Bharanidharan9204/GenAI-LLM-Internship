@@ -1,4 +1,4 @@
-# Task 11: Character Tokenizer
+# Day 6: Character Tokenizer
 # Encode text into character IDs and decode IDs back into text.
 
 # Step 1: Three example sentences
